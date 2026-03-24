@@ -1,0 +1,15 @@
+{
+  "short_name": "SAGIP v3",
+  "name": "Project Sagip: Agri-Risk Engine",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2329/2329016.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff"
+}
